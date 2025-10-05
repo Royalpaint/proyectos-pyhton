@@ -3,10 +3,7 @@ import numpy as np
 # 1. Matriz de Coeficientes [A] (Matriz de Admitancias del Sistema)
 # [ 4  -2 ]
 # [ -2  5 ]
-A = np.array([
-    [4, -2],
-    [-2, 5]
-])
+A = np.array([[4, -2],[-2, 5]]) # al separa por una , se crea una nueva fila
 
 # 2. Vector de Resultados [b] (Vector de Corrientes Inyectadas)
 # [ 10 ]
